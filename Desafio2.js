@@ -21,7 +21,6 @@ function calcularRank(vitorias, derrotas) {
     return `O Herói tem de saldo de ${saldoVitorias} está no nível de ${nivel}`;
 }
 
-// Exemplo de uso
 let vitorias = 75;
 let derrotas = 20;
 
